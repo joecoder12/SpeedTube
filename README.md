@@ -1,6 +1,6 @@
 # ⚡ SpeedTube
 
-[![CI](https://github.com/divijaiwanth/SpeedTube/actions/workflows/ci.yml/badge.svg)](https://github.com/divijaiwanth/SpeedTube/actions/workflows/ci.yml)
+[![CI](https://github.com/joecoder12/SpeedTube/actions/workflows/ci.yml/badge.svg)](https://github.com/joecoder12/SpeedTube/actions/workflows/ci.yml)
 
 > Get up to speed on any YouTube video — instantly.
 
@@ -285,7 +285,7 @@ Log files rotate at 10MB and are retained for 7 days.
 Spins up the backend, frontend, and Redis together with one command.
 
 ```bash
-git clone https://github.com/divijaiwanth/SpeedTube.git
+git clone https://github.com/joecoder12/SpeedTube.git
 cd SpeedTube
 
 # Add your API keys
@@ -310,7 +310,7 @@ First run downloads the embedding + reranker models from HuggingFace (~1-3 minut
 #### Backend
 
 ```bash
-git clone https://github.com/divijaiwanth/SpeedTube.git
+git clone https://github.com/joecoder12/SpeedTube.git
 cd SpeedTube
 
 uv sync
@@ -358,3 +358,8 @@ npm start
 - YouTube occasionally rate-limits transcript requests from unauthenticated/cloud IPs (`429`). Drop a `cookies.txt` (Netscape format, exported from a logged-in browser session) in the repo root — `langchain_helper.py` picks it up automatically if present.
 - Circuit breaker state resets on server restart — persistent state coming with Redis in Phase 5.
 - HyDE disabled locally due to inference latency — will be re-enabled on Bedrock.
+---
+
+## Credits
+
+SpeedTube was originally created by **DJxSTARgamerYT** ([divijaiwanth/SpeedTube](https://github.com/divijaiwanth/SpeedTube)) and is distributed under the [MIT License](LICENSE). The original commit history and copyright notice are preserved in this repository.
